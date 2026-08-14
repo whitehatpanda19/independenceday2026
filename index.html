@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>80th Independence Day of India</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 3D Glassmorphism Intro Screen -->
+    <div id="intro-screen">
+        <div class="glass-card">
+            <div class="chakra-icon" id="chakra-spokes"></div>
+            <h1>Happy 80th Independence Day</h1>
+            <h2>15 August 2026</h2>
+            <button id="enter-btn">Click to Enter</button>
+        </div>
+    </div>
+
+    <!-- Sky Background & Clouds -->
+    <div id="sky">
+        <div class="cloud cloud1"></div>
+        <div class="cloud cloud2"></div>
+        <div class="cloud cloud1" style="top: 60%; left: -300px; animation-duration: 40s;"></div>
+        <div class="cloud cloud2" style="top: 20%; left: -500px; animation-duration: 35s;"></div>
+    </div>
+
+    <!-- Realistic Uneven Mountains Background -->
+    <div class="mountains">
+        <svg viewBox="0 0 1200 400" preserveAspectRatio="none">
+            <!-- Back Layer -->
+            <path d="M0,400 L0,200 L40,230 L90,140 L150,190 L210,110 L280,200 L340,130 L410,220 L480,90 L550,170 L610,120 L680,230 L760,100 L840,200 L910,130 L980,240 L1060,110 L1140,190 L1200,130 L1200,400 Z" fill="#75a9c9"/>
+            <!-- Middle Layer -->
+            <path d="M0,400 L0,270 L60,290 L120,210 L190,280 L260,180 L330,260 L410,170 L480,270 L560,160 L630,240 L700,190 L770,290 L860,170 L930,270 L1010,190 L1090,280 L1160,210 L1200,250 L1200,400 Z" fill="#588ba8"/>
+            <!-- Front Layer -->
+            <path d="M0,400 L0,330 L70,360 L150,280 L230,340 L320,250 L410,330 L500,240 L590,320 L680,270 L770,360 L870,260 L960,340 L1050,270 L1140,340 L1200,290 L1200,400 Z" fill="#3c7a6e"/>
+        </svg>
+    </div>
+
+    <!-- Persistent Fireworks Title -->
+    <div id="sky-title-container">
+        <div class="sparkle-text">Happy 80th Independence Day to Us</div>
+    </div>
+
+    <!-- Animated Grass -->
+    <div class="grass-layer grass-back"></div>
+    <div class="grass-layer grass-front"></div>
+
+    <!-- Canvases -->
+    <canvas id="fireworks-canvas"></canvas>
+    <canvas id="flag-canvas"></canvas>
+    <canvas id="flower-canvas"></canvas>
+
+    <!-- Rope Drag Hitbox -->
+    <div id="rope-hitbox" class="interactive">
+        <div id="drag-hint">Drag down to hoist</div>
+    </div>
+
+    <!-- UI Layer -->
+    <div id="ui-layer">
+        <div id="controls-wrapper">
+            <div id="wind-control" class="panel interactive">
+                <label for="wind-slider">Wind Speed: <span id="wind-val">Calm</span></label>
+                <input type="range" id="wind-slider" min="0.5" max="5" step="0.1" value="0.5" style="width: 100%;">
+            </div>
+
+            <div id="music-player" class="panel interactive">
+                <h3>Jana Gana Mana (Instrumental)</h3>
+                <div id="music-controls">
+                    <button id="play-pause">Play Anthem</button>
+                </div>
+                <audio id="bg-audio" src="https://upload.wikimedia.org/wikipedia/commons/9/94/Jana_Gana_Mana_instrumental.ogg"></audio>
+            </div>
+            
+            <!-- Fireworks Button -->
+            <div id="firework-control" class="panel interactive">
+                <button id="light-fireworks-btn">Light Fireworks</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
